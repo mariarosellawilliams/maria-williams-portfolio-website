@@ -76,7 +76,7 @@ export const profile = {
   bio: [
     'Maria Williams is a Los Angeles-based model and creative talent working across fashion, beauty, fragrance, lifestyle, streetwear, runway, and branded campaigns. Modeling is the heart of her work, and she has also appeared on screen as a background dancer and background actress in music videos and film.',
     'Her movement background through the USC Kaufman School of Dance brings ease, control, and storytelling to every frame — on set, on the runway, and in front of the camera.',
-    'Alongside her creative work, Maria is a Computational Neuroscience major at USC. Studying how the brain perceives, moves, and feels shapes the way she approaches her craft — pairing an analytical understanding of the body and emotion with instinctive artistry, giving her work a rare, multidimensional depth.',
+    'Alongside her creative work, Maria is a Computational Neuroscience graduate of USC. Studying how the brain perceives, moves, and feels shapes the way she approaches her craft — pairing an analytical understanding of the body and emotion with instinctive artistry, giving her work a rare, multidimensional depth.',
   ],
   /**
    * Social profiles. Set `href` to the full profile URL and `handle` to the
@@ -139,7 +139,7 @@ export const resumes: Resume[] = [
     title: ['Modeling', 'Résumé'],
     src: '/maria-williams-modeling-resume.pdf',
     fileName: 'Maria-Williams-Modeling-Resume.pdf',
-    pages: [{ src: '/previews/maria-williams-modeling-resume-p1.webp', width: 1530, height: 1400 }],
+    pages: [{ src: '/previews/maria-williams-modeling-resume-p1.webp', width: 1530, height: 1980 }],
   },
   {
     id: 'professional',
