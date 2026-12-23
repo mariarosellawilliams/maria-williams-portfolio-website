@@ -139,7 +139,7 @@ export const resumes: Resume[] = [
     title: ['Modeling', 'Résumé'],
     src: '/maria-williams-modeling-resume.pdf',
     fileName: 'Maria-Williams-Modeling-Resume.pdf',
-    pages: [{ src: '/previews/maria-williams-modeling-resume-p1.webp', width: 1530, height: 1400 }],
+    pages: [{ src: '/previews/maria-williams-modeling-resume-p1.webp', width: 1530, height: 1980 }],
   },
   {
     id: 'professional',
